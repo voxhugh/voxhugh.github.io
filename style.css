@@ -56,7 +56,7 @@ a:hover { color: var(--accent); }
 }
 .avatar {
   display: block;
-  width: clamp(136px, 11vw, 156px);
+  width: clamp(220px, 20vw, 280px);
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 0;
@@ -122,7 +122,7 @@ h1 em { color: #77796f; font-weight: 400; }
   .topbar, .footer { width: 100%; margin-left: 0; }
   .topbar::after, .footer::before { width: 100%; }
   .intro { padding-top: 76px; }
-  .avatar { width: clamp(108px, 30vw, 120px); }
+  .avatar { width: clamp(128px, 34vw, 144px); }
   .profile-line { gap: 16px; margin-bottom: 20px; }
   .rule { margin-top: 56px; }
   .content-section { padding: 20px 0 21px; }
