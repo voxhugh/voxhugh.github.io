@@ -114,7 +114,7 @@ h1 em { color: #77796f; font-weight: 400; }
   .topbar, .footer { width: calc(100vw - 64px); margin-left: calc((100% - (100vw - 64px)) / 2); }
   .topbar::after, .footer::before { width: calc(100vw - 64px); }
   .footer { margin-top: 58px; }
-  .intro, .content-sections { width: min(100%, 900px); margin-left: clamp(0px, 4vw, 48px); }
+  .intro, .content-sections { width: 100%; margin-left: 0; }
   .intro {
     padding-top: 56px;
     text-align: center;
