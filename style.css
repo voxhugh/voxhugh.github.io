@@ -24,7 +24,7 @@ a:hover { color: var(--accent); }
 .page { width: min(100% - 112px, 1320px); margin: 0 auto; padding: 34px 0 28px; }
 .topbar {
   position: relative;
-  display: flex; align-items: center; justify-content: space-between;
+  display: flex; align-items: center; justify-content: flex-end;
   width: calc(100vw - 112px);
   margin-left: calc((100% - (100vw - 112px)) / 2);
   padding-bottom: 17px;
@@ -38,8 +38,6 @@ a:hover { color: var(--accent); }
   border-bottom: 1px solid var(--line);
   transform: translateX(-50%);
 }
-.wordmark { font-family: var(--serif); font-size: 24px; line-height: 1; letter-spacing: -.08em; }
-.wordmark span { color: var(--accent); }
 .top-note { color: var(--muted); font-size: 10px; letter-spacing: .16em; }
 .dot { padding: 0 5px; color: var(--accent); }
 .intro, .content-sections {
@@ -56,12 +54,17 @@ a:hover { color: var(--accent); }
 }
 .avatar {
   display: block;
-  width: clamp(300px, 25vw, 360px);
+  width: clamp(400px, 30vw, 460px);
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 0;
 }
-.eyebrow { margin: 0; color: var(--accent); font-size: 10px; letter-spacing: .22em; }
+.eyebrow {
+  margin: 0;
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: .18em;
+}
 h1 {
   margin: 0; font-family: var(--serif); font-size: clamp(48px, 8.4vw, 82px);
   font-weight: 400; line-height: 1.12; letter-spacing: -.055em;
@@ -142,8 +145,8 @@ h1 em { color: #77796f; font-weight: 400; }
     gap: 18px;
     margin-bottom: 30px;
   }
-  .avatar { width: min(82vw, 340px); }
-  .eyebrow { letter-spacing: .24em; }
+  .avatar { width: min(82vw, 400px); }
+  .eyebrow { letter-spacing: .18em; }
   h1 { text-align: center; }
   .lead { margin-top: 22px; }
   .rule {
