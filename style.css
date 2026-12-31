@@ -21,7 +21,7 @@ body {
 }
 a { color: inherit; text-decoration: none; }
 a:hover { color: var(--accent); }
-.page { width: min(100% - 80px, 1000px); margin: 0 auto; padding: 34px 0 28px; }
+.page { width: min(100% - 112px, 1320px); margin: 0 auto; padding: 34px 0 28px; }
 .topbar {
   display: flex; align-items: center; justify-content: space-between;
   padding-bottom: 17px; border-bottom: 1px solid var(--line);
@@ -30,7 +30,11 @@ a:hover { color: var(--accent); }
 .wordmark span { color: var(--accent); }
 .top-note { color: var(--muted); font-size: 10px; letter-spacing: .16em; }
 .dot { padding: 0 5px; color: var(--accent); }
-.intro { padding: clamp(64px, 8vw, 104px) 0 48px; }
+.intro, .content-sections {
+  width: min(100%, 940px);
+  margin-left: clamp(0px, 6vw, 96px);
+}
+.intro { padding: clamp(64px, 7vw, 104px) 0 48px; }
 .eyebrow { margin: 0 0 24px; color: var(--accent); font-size: 10px; letter-spacing: .22em; }
 h1 {
   margin: 0; font-family: var(--serif); font-size: clamp(48px, 8.4vw, 82px);
@@ -67,8 +71,13 @@ h1 em { color: #77796f; font-weight: 400; }
   padding-top: 16px; border-top: 1px solid var(--line);
   color: var(--muted); font-size: 10px; letter-spacing: .08em;
 }
+@media (max-width: 900px) {
+  .page { width: min(100% - 64px, 1180px); }
+  .intro, .content-sections { width: min(100%, 900px); margin-left: clamp(0px, 4vw, 48px); }
+}
 @media (max-width: 600px) {
   .page { width: min(100% - 36px, 1000px); padding-top: 24px; }
+  .intro, .content-sections { width: 100%; margin-left: 0; }
   .intro { padding-top: 76px; }
   .rule { margin-top: 56px; }
   .content-section { padding: 20px 0 21px; }
