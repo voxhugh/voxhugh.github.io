@@ -122,10 +122,23 @@ h1 em { color: #77796f; font-weight: 400; }
   .intro, .content-sections { width: 100%; margin-left: 0; }
   .topbar, .footer { width: 100%; margin-left: 0; }
   .topbar::after, .footer::before { width: 100%; }
-  .intro { padding-top: 76px; }
-  .avatar { width: clamp(176px, 52vw, 208px); }
-  .profile-line { gap: 18px; margin-bottom: 24px; }
-  .rule { margin-top: 56px; }
+  .intro {
+    padding-top: 56px;
+    text-align: center;
+  }
+  .profile-line {
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+  .avatar { width: min(82vw, 340px); }
+  .eyebrow { letter-spacing: .24em; }
+  h1 { text-align: center; }
+  .lead { margin-top: 22px; }
+  .rule {
+    justify-content: center;
+    margin-top: 48px;
+  }
   .content-section { padding: 20px 0 21px; }
   .entry-title { font-size: 22px; }
   .entry-desc { max-width: 250px; }
