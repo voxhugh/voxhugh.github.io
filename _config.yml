@@ -1,0 +1,16 @@
+title: 刘颖超
+description: "刘颖超的个人主页。"
+lang: zh-CN
+
+author:
+  name: 刘颖超
+  occupation: Software engineer
+  interests: 偏爱单机游戏。
+  motto: 皑如山上雪，皎若云间月。
+  email: voxhugh@icloud.com
+  github: https://github.com/voxhugh
+  avatar: /assets/avatar.png
+
+links:
+  code: https://github.com/voxhugh?tab=repositories
+  craft: https://voxhugh.github.io/lotus
