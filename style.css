@@ -69,12 +69,11 @@ a:hover { color: var(--accent); }
   color: var(--muted);
   background: transparent;
   cursor: pointer;
-  transition: color .18s ease, background-color .18s ease;
+  transition: color .18s ease;
 }
 
 .theme-toggle:hover {
   color: var(--ink);
-  background: color-mix(in srgb, var(--muted) 12%, transparent);
 }
 
 .theme-toggle:focus-visible {
