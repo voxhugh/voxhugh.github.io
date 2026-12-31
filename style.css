@@ -21,7 +21,7 @@ body {
 }
 a { color: inherit; text-decoration: none; }
 a:hover { color: var(--accent); }
-.page { width: min(100% - 52px, 820px); margin: 0 auto; padding: 34px 0 28px; }
+.page { width: min(100% - 80px, 1000px); margin: 0 auto; padding: 34px 0 28px; }
 .topbar {
   display: flex; align-items: center; justify-content: space-between;
   padding-bottom: 17px; border-bottom: 1px solid var(--line);
@@ -30,7 +30,7 @@ a:hover { color: var(--accent); }
 .wordmark span { color: var(--accent); }
 .top-note { color: var(--muted); font-size: 10px; letter-spacing: .16em; }
 .dot { padding: 0 5px; color: var(--accent); }
-.intro { padding: clamp(88px, 15vw, 150px) 0 48px; }
+.intro { padding: clamp(64px, 8vw, 104px) 0 48px; }
 .eyebrow { margin: 0 0 24px; color: var(--accent); font-size: 10px; letter-spacing: .22em; }
 h1 {
   margin: 0; font-family: var(--serif); font-size: clamp(48px, 8.4vw, 82px);
@@ -39,7 +39,7 @@ h1 {
 h1 em { color: #77796f; font-weight: 400; }
 .lead { margin: 26px 0 0; color: #707168; font-family: var(--serif); font-size: 17px; }
 .rule {
-  display: flex; gap: 16px; align-items: center; margin-top: 68px;
+  display: flex; gap: 16px; align-items: center; margin-top: 56px;
   color: var(--muted); font-size: 10px; letter-spacing: .15em;
 }
 .content-sections { border-top: 1px solid var(--line); }
@@ -68,8 +68,8 @@ h1 em { color: #77796f; font-weight: 400; }
   color: var(--muted); font-size: 10px; letter-spacing: .08em;
 }
 @media (max-width: 600px) {
-  .page { width: min(100% - 36px, 820px); padding-top: 24px; }
-  .intro { padding-top: 100px; }
+  .page { width: min(100% - 36px, 1000px); padding-top: 24px; }
+  .intro { padding-top: 76px; }
   .rule { margin-top: 56px; }
   .content-section { padding: 20px 0 21px; }
   .entry-title { font-size: 22px; }
