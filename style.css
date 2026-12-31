@@ -34,7 +34,7 @@ a:hover { color: var(--accent); }
   position: absolute;
   bottom: 0;
   left: 50%;
-  width: min(100%, 1000px);
+  width: clamp(840px, 76vw, 1480px);
   border-bottom: 1px solid var(--line);
   transform: translateX(-50%);
 }
@@ -91,13 +91,14 @@ h1 em { color: #77796f; font-weight: 400; }
   position: absolute;
   top: 0;
   left: 50%;
-  width: min(100%, 1000px);
+  width: clamp(840px, 76vw, 1480px);
   border-top: 1px solid var(--line);
   transform: translateX(-50%);
 }
 @media (max-width: 900px) {
   .page { width: min(100% - 64px, 1180px); }
   .topbar, .footer { width: calc(100vw - 64px); margin-left: calc((100% - (100vw - 64px)) / 2); }
+  .topbar::after, .footer::before { width: calc(100vw - 64px); }
   .footer { margin-top: 58px; }
   .intro, .content-sections { width: min(100%, 900px); margin-left: clamp(0px, 4vw, 48px); }
 }
@@ -105,6 +106,7 @@ h1 em { color: #77796f; font-weight: 400; }
   .page { width: min(100% - 36px, 1000px); padding-top: 24px; }
   .intro, .content-sections { width: 100%; margin-left: 0; }
   .topbar, .footer { width: 100%; margin-left: 0; }
+  .topbar::after, .footer::before { width: 100%; }
   .intro { padding-top: 76px; }
   .rule { margin-top: 56px; }
   .content-section { padding: 20px 0 21px; }
