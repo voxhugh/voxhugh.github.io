@@ -115,7 +115,18 @@ h1 em { color: #77796f; font-weight: 400; }
   .topbar::after, .footer::before { width: calc(100vw - 64px); }
   .footer { margin-top: 58px; }
   .intro, .content-sections { width: min(100%, 900px); margin-left: clamp(0px, 4vw, 48px); }
-  .avatar { width: clamp(260px, 36vw, 320px); }
+  .intro {
+    padding-top: 56px;
+    text-align: center;
+  }
+  .profile-line {
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  .avatar { width: min(82vw, 400px); }
+  h1 { text-align: center; }
+  .rule { justify-content: center; }
 }
 @media (max-width: 600px) {
   .page { width: min(100% - 36px, 1000px); padding-top: 24px; }
