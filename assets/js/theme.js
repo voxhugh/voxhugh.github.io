@@ -20,7 +20,7 @@
     toggle.setAttribute("aria-label", `切换到${nextLabel}主题`);
     toggle.setAttribute("title", `切换到${nextLabel}主题`);
     toggle.setAttribute("aria-pressed", String(dark));
-    if (themeColor) themeColor.content = dark ? "#191c1d" : "#f7f6f2";
+    if (themeColor) themeColor.content = getComputedStyle(root).getPropertyValue("--paper").trim();
   };
 
   toggle.addEventListener("click", () => {
@@ -33,7 +33,8 @@
   });
 
   systemTheme.addEventListener("change", event => {
-    if (getSavedTheme() === "light" || getSavedTheme() === "dark") return;
+    const savedTheme = getSavedTheme();
+    if (savedTheme === "light" || savedTheme === "dark") return;
     root.dataset.theme = event.matches ? "dark" : "light";
     updateThemeControl();
   });
